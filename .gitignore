@@ -1,0 +1,20 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SQL Server database & backup files
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+*.dacpac
+*.bacpac
+
+# IDE / Editor temporary files
+.vs/
+.vscode/
+*.suo
+*.user
+*.log
